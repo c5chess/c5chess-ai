@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "c5chess",
+  "displayName": "c5chess",
+  "version": "1.0.0",
+  "description": "Review your Chess.com, Lichess and tournament games with Stockfish 19, and find your weakest openings and the mistakes that cost you rating points.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "hello c5chess",
+    "Review my last loss",
+    "Why am I stuck at my rating?"
+  ],
+  "author": {
+    "name": "Aravind J",
+    "email": "supportc5chess@gmail.com",
+    "url": "https://c5chess.com"
+  },
+  "homepage": "https://c5chess.com",
+  "keywords": [
+    "chess",
+    "stockfish",
+    "chess.com",
+    "lichess",
+    "game review",
+    "openings"
+  ]
+}
