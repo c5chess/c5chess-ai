@@ -94,6 +94,10 @@ c5chess is for studying finished games. It is not for help during a game that is
 - [Terms](https://c5chess.com/terms.html)
 - [Support](https://c5chess.com/support.html), or write to supportc5chess@gmail.com
 
+## Licence
+
+The files in this repository are under the [MIT licence](LICENSE). The c5chess name and logo are not included in it.
+
 ## Get c5chess
 
 [Web](https://c5chess.com) · [iPhone and iPad](https://apps.apple.com/us/app/c5chess-chess-analysis-engine/id6835061838) · [Android (join the test)](https://c5chess.com/android)
